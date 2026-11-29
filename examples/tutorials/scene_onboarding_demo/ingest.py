@@ -31,14 +31,14 @@ from scene_onboarding_demo.admin import (
     LAB_KEY,
     PROJECT_KEY,
 )
-from scene_onboarding_demo.manifest import (
+from scene_onboarding_demo.register import register_recording, register_session_details
+from scene_onboarding_demo.schemas import Kinematics, Recording, Trajectory
+from scene_onboarding_demo.validate import (
     discover_sessions,
     dlc_project_code,
     read_session_folder,
     read_video_timestamps,
 )
-from scene_onboarding_demo.register import register_recording, register_session_details
-from scene_onboarding_demo.schemas import Kinematics, Recording, Trajectory
 
 log = logging.getLogger(__name__)
 
