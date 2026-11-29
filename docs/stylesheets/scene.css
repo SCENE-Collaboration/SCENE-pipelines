@@ -58,3 +58,11 @@
 .md-nav--primary .md-nav__item--section > label.md-nav__link {
   color: var(--md-default-fg-color);
 }
+
+/* Code blocks in notebook Markdown cells: the same size and background as code cells. */
+.jupyter-wrapper .jp-RenderedMarkdown .highlight pre {
+  font-size: var(--jp-code-font-size);
+  line-height: 1.4;
+  background-color: var(--jp-cell-editor-background);
+  padding: 5px 10px;
+}
