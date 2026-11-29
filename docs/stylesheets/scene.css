@@ -66,3 +66,8 @@
   background-color: var(--jp-cell-editor-background);
   padding: 5px 10px;
 }
+
+/* Wider pages: Material's default is 61rem. */
+.md-grid {
+  max-width: 1440px;
+}
