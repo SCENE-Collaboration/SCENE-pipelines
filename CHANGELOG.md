@@ -14,7 +14,7 @@
 ### Changed
 
 - The MouseAR migration tutorial is now tutorial 03, after the onboarding demo (#27).
-- Tutorial 02: clearer structure and step-by-step table diagrams; change style css to larger max width (#29).
+- Tutorial 02: clearer structure and step-by-step table diagrams (#29).
 - Docs: code blocks in notebook Markdown cells match the code cells; wider pages (#29).
 - Tutorial 03 installs MLAI-Base-schemas `v3.0.0rc1` and links SCENE_MouseAR `v0.1.0rc1` (#23).
 - README and installation docs: links to the published docs, install from `main` or a tag (#12).
