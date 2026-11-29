@@ -8,8 +8,8 @@ from __future__ import annotations
 
 import numpy as np
 
-from scene_onboarding_demo.manifest import RecordingEntry, SessionEntry
 from scene_onboarding_demo.schemas import Arena, Recording, ScoreSheet, SessionInfo
+from scene_onboarding_demo.validate import RecordingEntry, SessionEntry
 
 
 def register_session_details(entry: SessionEntry, *, session: dict) -> None:
